@@ -2872,6 +2872,2996 @@
    "file": "images/un_wp_30.webp",
    "pro": false,
    "price": 0
+  },
+  {
+   "id": "rl_krishna_01",
+   "name": "Lord Krishna 1",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_02",
+   "name": "Lord Krishna 2",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_03",
+   "name": "Lord Krishna 3",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_03.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_krishna_04",
+   "name": "Lord Krishna 4",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_04.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_krishna_05",
+   "name": "Lord Krishna 5",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_06",
+   "name": "Lord Krishna 6",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_06.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_07",
+   "name": "Lord Krishna 7",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_07.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_krishna_08",
+   "name": "Lord Krishna 8",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_08.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_krishna_09",
+   "name": "Lord Krishna 9",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_09.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_10",
+   "name": "Lord Krishna 10",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_10.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_krishna_11",
+   "name": "Lord Krishna 11",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_11.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_12",
+   "name": "Lord Krishna 12",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_12.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_13",
+   "name": "Lord Krishna 13",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_13.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_krishna_14",
+   "name": "Lord Krishna 14",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_14.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_15",
+   "name": "Lord Krishna 15",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_15.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_16",
+   "name": "Lord Krishna 16",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_16.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_17",
+   "name": "Lord Krishna 17",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_17.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_krishna_18",
+   "name": "Lord Krishna 18",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_18.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_krishna_19",
+   "name": "Lord Krishna 19",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_19.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_20",
+   "name": "Lord Krishna 20",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_20.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_krishna_21",
+   "name": "Lord Krishna 21",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_21.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_22",
+   "name": "Lord Krishna 22",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_22.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_23",
+   "name": "Lord Krishna 23",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_23.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_24",
+   "name": "Lord Krishna 24",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_24.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_krishna_25",
+   "name": "Lord Krishna 25",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_25.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_26",
+   "name": "Lord Krishna 26",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_26.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_27",
+   "name": "Lord Krishna 27",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_27.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_krishna_28",
+   "name": "Lord Krishna 28",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_28.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_29",
+   "name": "Lord Krishna 29",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_29.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_30",
+   "name": "Lord Krishna 30",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_30.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_krishna_31",
+   "name": "Lord Krishna 31",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_31.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_32",
+   "name": "Lord Krishna 32",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_32.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_33",
+   "name": "Lord Krishna 33",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_33.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_krishna_34",
+   "name": "Lord Krishna 34",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_34.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_krishna_35",
+   "name": "Lord Krishna 35",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_35.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_36",
+   "name": "Lord Krishna 36",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_36.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_krishna_37",
+   "name": "Lord Krishna 37",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "krishna",
+   "file": "images/rl_krishna_37.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_01",
+   "name": "Lord Shiva 1",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_01.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_shiva_02",
+   "name": "Lord Shiva 2",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_03",
+   "name": "Lord Shiva 3",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_03.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_04",
+   "name": "Lord Shiva 4",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_04.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_05",
+   "name": "Lord Shiva 5",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_05.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_shiva_06",
+   "name": "Lord Shiva 6",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_06.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_shiva_07",
+   "name": "Lord Shiva 7",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_07.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_08",
+   "name": "Lord Shiva 8",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_08.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_09",
+   "name": "Lord Shiva 9",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_09.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_10",
+   "name": "Lord Shiva 10",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_10.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_11",
+   "name": "Lord Shiva 11",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_11.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_shiva_12",
+   "name": "Lord Shiva 12",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_12.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_shiva_13",
+   "name": "Lord Shiva 13",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_13.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_14",
+   "name": "Lord Shiva 14",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_14.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_15",
+   "name": "Lord Shiva 15",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_15.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_shiva_16",
+   "name": "Lord Shiva 16",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_16.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_17",
+   "name": "Lord Shiva 17",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_17.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_18",
+   "name": "Lord Shiva 18",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_18.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_19",
+   "name": "Lord Shiva 19",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_19.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_shiva_20",
+   "name": "Lord Shiva 20",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_20.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_21",
+   "name": "Lord Shiva 21",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_21.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_22",
+   "name": "Lord Shiva 22",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_22.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_shiva_23",
+   "name": "Lord Shiva 23",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_23.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_24",
+   "name": "Lord Shiva 24",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_24.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_shiva_25",
+   "name": "Lord Shiva 25",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "shiva",
+   "file": "images/rl_shiva_25.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_ram_01",
+   "name": "Lord Ram 1",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_01.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_ram_02",
+   "name": "Lord Ram 2",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_02.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_ram_03",
+   "name": "Lord Ram 3",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_03.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_04",
+   "name": "Lord Ram 4",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_04.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_05",
+   "name": "Lord Ram 5",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_06",
+   "name": "Lord Ram 6",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_06.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_ram_07",
+   "name": "Lord Ram 7",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_07.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_08",
+   "name": "Lord Ram 8",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_08.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_09",
+   "name": "Lord Ram 9",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_09.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_ram_10",
+   "name": "Lord Ram 10",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_10.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_11",
+   "name": "Lord Ram 11",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_11.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_12",
+   "name": "Lord Ram 12",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_12.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_ram_13",
+   "name": "Lord Ram 13",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_13.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_14",
+   "name": "Lord Ram 14",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_14.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_15",
+   "name": "Lord Ram 15",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_15.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_ram_16",
+   "name": "Lord Ram 16",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_16.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_ram_17",
+   "name": "Lord Ram 17",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_17.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_18",
+   "name": "Lord Ram 18",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_18.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_19",
+   "name": "Lord Ram 19",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_19.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_ram_20",
+   "name": "Lord Ram 20",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_20.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_21",
+   "name": "Lord Ram 21",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_21.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_ram_22",
+   "name": "Lord Ram 22",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_22.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_ram_23",
+   "name": "Lord Ram 23",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_23.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_24",
+   "name": "Lord Ram 24",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_24.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_25",
+   "name": "Lord Ram 25",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_25.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_ram_26",
+   "name": "Lord Ram 26",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_26.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_27",
+   "name": "Lord Ram 27",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_27.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_28",
+   "name": "Lord Ram 28",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_28.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_29",
+   "name": "Lord Ram 29",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_29.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_ram_30",
+   "name": "Lord Ram 30",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_30.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_31",
+   "name": "Lord Ram 31",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_31.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_ram_32",
+   "name": "Lord Ram 32",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_32.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_33",
+   "name": "Lord Ram 33",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_33.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_34",
+   "name": "Lord Ram 34",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_34.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ram_35",
+   "name": "Lord Ram 35",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_35.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_ram_36",
+   "name": "Lord Ram 36",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ram",
+   "file": "images/rl_ram_36.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_ganesha_01",
+   "name": "Lord Ganesha 1",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_01.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_ganesha_02",
+   "name": "Lord Ganesha 2",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_02.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_ganesha_03",
+   "name": "Lord Ganesha 3",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_03.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_04",
+   "name": "Lord Ganesha 4",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_04.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_05",
+   "name": "Lord Ganesha 5",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_06",
+   "name": "Lord Ganesha 6",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_06.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_ganesha_07",
+   "name": "Lord Ganesha 7",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_07.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_08",
+   "name": "Lord Ganesha 8",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_08.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_09",
+   "name": "Lord Ganesha 9",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_09.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_ganesha_10",
+   "name": "Lord Ganesha 10",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_10.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_11",
+   "name": "Lord Ganesha 11",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_11.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_12",
+   "name": "Lord Ganesha 12",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_12.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_ganesha_13",
+   "name": "Lord Ganesha 13",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_13.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_14",
+   "name": "Lord Ganesha 14",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_14.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_15",
+   "name": "Lord Ganesha 15",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_15.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_ganesha_16",
+   "name": "Lord Ganesha 16",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_16.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_ganesha_17",
+   "name": "Lord Ganesha 17",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_17.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_18",
+   "name": "Lord Ganesha 18",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_18.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_19",
+   "name": "Lord Ganesha 19",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_19.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_ganesha_20",
+   "name": "Lord Ganesha 20",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_20.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_21",
+   "name": "Lord Ganesha 21",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_21.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_ganesha_22",
+   "name": "Lord Ganesha 22",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_22.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_ganesha_23",
+   "name": "Lord Ganesha 23",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_23.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_24",
+   "name": "Lord Ganesha 24",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_24.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_25",
+   "name": "Lord Ganesha 25",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_25.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_ganesha_26",
+   "name": "Lord Ganesha 26",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_26.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_27",
+   "name": "Lord Ganesha 27",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_27.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_28",
+   "name": "Lord Ganesha 28",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_28.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_ganesha_29",
+   "name": "Lord Ganesha 29",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_29.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_ganesha_30",
+   "name": "Lord Ganesha 30",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "ganesha",
+   "file": "images/rl_ganesha_30.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_lakshmi_01",
+   "name": "Goddess Lakshmi 1",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "lakshmi",
+   "file": "images/rl_lakshmi_01.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_lakshmi_02",
+   "name": "Goddess Lakshmi 2",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "lakshmi",
+   "file": "images/rl_lakshmi_02.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_lakshmi_03",
+   "name": "Goddess Lakshmi 3",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "lakshmi",
+   "file": "images/rl_lakshmi_03.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_lakshmi_04",
+   "name": "Goddess Lakshmi 4",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "lakshmi",
+   "file": "images/rl_lakshmi_04.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_lakshmi_05",
+   "name": "Goddess Lakshmi 5",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "lakshmi",
+   "file": "images/rl_lakshmi_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_hanuman_01",
+   "name": "Lord Hanuman 1",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_hanuman_02",
+   "name": "Lord Hanuman 2",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_hanuman_03",
+   "name": "Lord Hanuman 3",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_03.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_hanuman_04",
+   "name": "Lord Hanuman 4",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_04.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_hanuman_05",
+   "name": "Lord Hanuman 5",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_hanuman_06",
+   "name": "Lord Hanuman 6",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_06.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_hanuman_07",
+   "name": "Lord Hanuman 7",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_07.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_hanuman_08",
+   "name": "Lord Hanuman 8",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_08.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_hanuman_09",
+   "name": "Lord Hanuman 9",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_09.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_hanuman_10",
+   "name": "Lord Hanuman 10",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_10.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_hanuman_11",
+   "name": "Lord Hanuman 11",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_11.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_hanuman_12",
+   "name": "Lord Hanuman 12",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_12.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_hanuman_13",
+   "name": "Lord Hanuman 13",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_13.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_hanuman_14",
+   "name": "Lord Hanuman 14",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_14.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_hanuman_15",
+   "name": "Lord Hanuman 15",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_15.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_hanuman_16",
+   "name": "Lord Hanuman 16",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_16.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_hanuman_17",
+   "name": "Lord Hanuman 17",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_17.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_hanuman_18",
+   "name": "Lord Hanuman 18",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_18.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_hanuman_19",
+   "name": "Lord Hanuman 19",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_19.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_hanuman_20",
+   "name": "Lord Hanuman 20",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "hanuman",
+   "file": "images/rl_hanuman_20.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_durga_01",
+   "name": "Goddess Durga 1",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "durga",
+   "file": "images/rl_durga_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_durga_02",
+   "name": "Goddess Durga 2",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "durga",
+   "file": "images/rl_durga_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_durga_03",
+   "name": "Goddess Durga 3",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "durga",
+   "file": "images/rl_durga_03.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_durga_04",
+   "name": "Goddess Durga 4",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "durga",
+   "file": "images/rl_durga_04.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_durga_05",
+   "name": "Goddess Durga 5",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "durga",
+   "file": "images/rl_durga_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_swaminarayan_01",
+   "name": "Swaminarayan 1",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_swaminarayan_02",
+   "name": "Swaminarayan 2",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_swaminarayan_03",
+   "name": "Swaminarayan 3",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_03.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_swaminarayan_04",
+   "name": "Swaminarayan 4",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_04.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_swaminarayan_05",
+   "name": "Swaminarayan 5",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_swaminarayan_06",
+   "name": "Swaminarayan 6",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_06.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_swaminarayan_07",
+   "name": "Swaminarayan 7",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_07.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_swaminarayan_08",
+   "name": "Swaminarayan 8",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_08.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_swaminarayan_09",
+   "name": "Swaminarayan 9",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_09.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_swaminarayan_10",
+   "name": "Swaminarayan 10",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_10.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_swaminarayan_11",
+   "name": "Swaminarayan 11",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_11.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_swaminarayan_12",
+   "name": "Swaminarayan 12",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_12.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_swaminarayan_13",
+   "name": "Swaminarayan 13",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_13.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_swaminarayan_14",
+   "name": "Swaminarayan 14",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_14.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_swaminarayan_15",
+   "name": "Swaminarayan 15",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_15.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_swaminarayan_16",
+   "name": "Swaminarayan 16",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_16.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_swaminarayan_17",
+   "name": "Swaminarayan 17",
+   "category": "Religious",
+   "sub": "Hinduism",
+   "tag": "swaminarayan",
+   "file": "images/rl_swaminarayan_17.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_islamic_01",
+   "name": "Islamic 1",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "islamic",
+   "file": "images/rl_islamic_01.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_islamic_02",
+   "name": "Islamic 2",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "islamic",
+   "file": "images/rl_islamic_02.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_islamic_03",
+   "name": "Islamic 3",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "islamic",
+   "file": "images/rl_islamic_03.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_islamic_04",
+   "name": "Islamic 4",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "islamic",
+   "file": "images/rl_islamic_04.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_islamic_05",
+   "name": "Islamic 5",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "islamic",
+   "file": "images/rl_islamic_05.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_mosque_01",
+   "name": "Mosque 1",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_01.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_mosque_02",
+   "name": "Mosque 2",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_02.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_mosque_03",
+   "name": "Mosque 3",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_03.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mosque_04",
+   "name": "Mosque 4",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_04.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mosque_05",
+   "name": "Mosque 5",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mosque_06",
+   "name": "Mosque 6",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_06.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_mosque_07",
+   "name": "Mosque 7",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_07.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mosque_08",
+   "name": "Mosque 8",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_08.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mosque_09",
+   "name": "Mosque 9",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_09.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_mosque_10",
+   "name": "Mosque 10",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_10.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mosque_11",
+   "name": "Mosque 11",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_11.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mosque_12",
+   "name": "Mosque 12",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_12.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_mosque_13",
+   "name": "Mosque 13",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_13.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mosque_14",
+   "name": "Mosque 14",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_14.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mosque_15",
+   "name": "Mosque 15",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_15.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_mosque_16",
+   "name": "Mosque 16",
+   "category": "Religious",
+   "sub": "Islam",
+   "tag": "mosque",
+   "file": "images/rl_mosque_16.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_jesus_01",
+   "name": "Jesus Christ 1",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_01.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_jesus_02",
+   "name": "Jesus Christ 2",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_02.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_jesus_03",
+   "name": "Jesus Christ 3",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_03.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_jesus_04",
+   "name": "Jesus Christ 4",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_04.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_jesus_05",
+   "name": "Jesus Christ 5",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_05.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_jesus_06",
+   "name": "Jesus Christ 6",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_06.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_jesus_07",
+   "name": "Jesus Christ 7",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_07.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_jesus_08",
+   "name": "Jesus Christ 8",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_08.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_jesus_09",
+   "name": "Jesus Christ 9",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_09.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_jesus_10",
+   "name": "Jesus Christ 10",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_10.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_jesus_11",
+   "name": "Jesus Christ 11",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_11.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_jesus_12",
+   "name": "Jesus Christ 12",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_12.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_jesus_13",
+   "name": "Jesus Christ 13",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_13.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_jesus_14",
+   "name": "Jesus Christ 14",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_14.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_jesus_15",
+   "name": "Jesus Christ 15",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "jesus",
+   "file": "images/rl_jesus_15.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_mary_01",
+   "name": "Mother Mary 1",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "mary",
+   "file": "images/rl_mary_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mary_02",
+   "name": "Mother Mary 2",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "mary",
+   "file": "images/rl_mary_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mary_03",
+   "name": "Mother Mary 3",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "mary",
+   "file": "images/rl_mary_03.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_mary_04",
+   "name": "Mother Mary 4",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "mary",
+   "file": "images/rl_mary_04.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_mary_05",
+   "name": "Mother Mary 5",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "mary",
+   "file": "images/rl_mary_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mary_06",
+   "name": "Mother Mary 6",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "mary",
+   "file": "images/rl_mary_06.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mary_07",
+   "name": "Mother Mary 7",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "mary",
+   "file": "images/rl_mary_07.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mary_08",
+   "name": "Mother Mary 8",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "mary",
+   "file": "images/rl_mary_08.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_mary_09",
+   "name": "Mother Mary 9",
+   "category": "Religious",
+   "sub": "Christianity",
+   "tag": "mary",
+   "file": "images/rl_mary_09.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_buddha_01",
+   "name": "Buddha 1",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_buddha_02",
+   "name": "Buddha 2",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_buddha_03",
+   "name": "Buddha 3",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_03.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_buddha_04",
+   "name": "Buddha 4",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_04.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_buddha_05",
+   "name": "Buddha 5",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_buddha_06",
+   "name": "Buddha 6",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_06.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_buddha_07",
+   "name": "Buddha 7",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_07.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_buddha_08",
+   "name": "Buddha 8",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_08.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_buddha_09",
+   "name": "Buddha 9",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_09.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_buddha_10",
+   "name": "Buddha 10",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_10.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_buddha_11",
+   "name": "Buddha 11",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_11.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_buddha_12",
+   "name": "Buddha 12",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_12.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_buddha_13",
+   "name": "Buddha 13",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_13.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_buddha_14",
+   "name": "Buddha 14",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_14.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_buddha_15",
+   "name": "Buddha 15",
+   "category": "Religious",
+   "sub": "Buddhism",
+   "tag": "buddha",
+   "file": "images/rl_buddha_15.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_goldentemple_01",
+   "name": "Golden Temple 1",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "goldentemple",
+   "file": "images/rl_goldentemple_01.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_goldentemple_02",
+   "name": "Golden Temple 2",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "goldentemple",
+   "file": "images/rl_goldentemple_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_goldentemple_03",
+   "name": "Golden Temple 3",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "goldentemple",
+   "file": "images/rl_goldentemple_03.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_goldentemple_04",
+   "name": "Golden Temple 4",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "goldentemple",
+   "file": "images/rl_goldentemple_04.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_goldentemple_05",
+   "name": "Golden Temple 5",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "goldentemple",
+   "file": "images/rl_goldentemple_05.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_goldentemple_06",
+   "name": "Golden Temple 6",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "goldentemple",
+   "file": "images/rl_goldentemple_06.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_goldentemple_07",
+   "name": "Golden Temple 7",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "goldentemple",
+   "file": "images/rl_goldentemple_07.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_goldentemple_08",
+   "name": "Golden Temple 8",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "goldentemple",
+   "file": "images/rl_goldentemple_08.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_goldentemple_09",
+   "name": "Golden Temple 9",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "goldentemple",
+   "file": "images/rl_goldentemple_09.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_goldentemple_10",
+   "name": "Golden Temple 10",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "goldentemple",
+   "file": "images/rl_goldentemple_10.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_goldentemple_11",
+   "name": "Golden Temple 11",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "goldentemple",
+   "file": "images/rl_goldentemple_11.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_goldentemple_12",
+   "name": "Golden Temple 12",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "goldentemple",
+   "file": "images/rl_goldentemple_12.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_nanak_01",
+   "name": "Guru Nanak 1",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "nanak",
+   "file": "images/rl_nanak_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_nanak_02",
+   "name": "Guru Nanak 2",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "nanak",
+   "file": "images/rl_nanak_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_nanak_03",
+   "name": "Guru Nanak 3",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "nanak",
+   "file": "images/rl_nanak_03.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_nanak_04",
+   "name": "Guru Nanak 4",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "nanak",
+   "file": "images/rl_nanak_04.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_nanak_05",
+   "name": "Guru Nanak 5",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "nanak",
+   "file": "images/rl_nanak_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_nanak_06",
+   "name": "Guru Nanak 6",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "nanak",
+   "file": "images/rl_nanak_06.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_nanak_07",
+   "name": "Guru Nanak 7",
+   "category": "Religious",
+   "sub": "Sikhism",
+   "tag": "nanak",
+   "file": "images/rl_nanak_07.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mahavir_01",
+   "name": "Lord Mahavir 1",
+   "category": "Religious",
+   "sub": "Jainism",
+   "tag": "mahavir",
+   "file": "images/rl_mahavir_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mahavir_02",
+   "name": "Lord Mahavir 2",
+   "category": "Religious",
+   "sub": "Jainism",
+   "tag": "mahavir",
+   "file": "images/rl_mahavir_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_mahavir_03",
+   "name": "Lord Mahavir 3",
+   "category": "Religious",
+   "sub": "Jainism",
+   "tag": "mahavir",
+   "file": "images/rl_mahavir_03.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_mahavir_04",
+   "name": "Lord Mahavir 4",
+   "category": "Religious",
+   "sub": "Jainism",
+   "tag": "mahavir",
+   "file": "images/rl_mahavir_04.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_mahavir_05",
+   "name": "Lord Mahavir 5",
+   "category": "Religious",
+   "sub": "Jainism",
+   "tag": "mahavir",
+   "file": "images/rl_mahavir_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_neemkaroli_01",
+   "name": "Neem Karoli Baba 1",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "neemkaroli",
+   "file": "images/rl_neemkaroli_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_neemkaroli_02",
+   "name": "Neem Karoli Baba 2",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "neemkaroli",
+   "file": "images/rl_neemkaroli_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_neemkaroli_03",
+   "name": "Neem Karoli Baba 3",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "neemkaroli",
+   "file": "images/rl_neemkaroli_03.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_neemkaroli_04",
+   "name": "Neem Karoli Baba 4",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "neemkaroli",
+   "file": "images/rl_neemkaroli_04.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_neemkaroli_05",
+   "name": "Neem Karoli Baba 5",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "neemkaroli",
+   "file": "images/rl_neemkaroli_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_osho_01",
+   "name": "Osho 1",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "osho",
+   "file": "images/rl_osho_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_osho_02",
+   "name": "Osho 2",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "osho",
+   "file": "images/rl_osho_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_osho_03",
+   "name": "Osho 3",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "osho",
+   "file": "images/rl_osho_03.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_osho_04",
+   "name": "Osho 4",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "osho",
+   "file": "images/rl_osho_04.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_osho_05",
+   "name": "Osho 5",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "osho",
+   "file": "images/rl_osho_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_osho_06",
+   "name": "Osho 6",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "osho",
+   "file": "images/rl_osho_06.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_osho_07",
+   "name": "Osho 7",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "osho",
+   "file": "images/rl_osho_07.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_osho_08",
+   "name": "Osho 8",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "osho",
+   "file": "images/rl_osho_08.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_osho_09",
+   "name": "Osho 9",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "osho",
+   "file": "images/rl_osho_09.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_osho_10",
+   "name": "Osho 10",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "osho",
+   "file": "images/rl_osho_10.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_osho_11",
+   "name": "Osho 11",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "osho",
+   "file": "images/rl_osho_11.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_premanand_01",
+   "name": "Premanand Maharaj 1",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "premanand",
+   "file": "images/rl_premanand_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_premanand_02",
+   "name": "Premanand Maharaj 2",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "premanand",
+   "file": "images/rl_premanand_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_premanand_03",
+   "name": "Premanand Maharaj 3",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "premanand",
+   "file": "images/rl_premanand_03.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_premanand_04",
+   "name": "Premanand Maharaj 4",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "premanand",
+   "file": "images/rl_premanand_04.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_premanand_05",
+   "name": "Premanand Maharaj 5",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "premanand",
+   "file": "images/rl_premanand_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_premanand_06",
+   "name": "Premanand Maharaj 6",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "premanand",
+   "file": "images/rl_premanand_06.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_premanand_07",
+   "name": "Premanand Maharaj 7",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "premanand",
+   "file": "images/rl_premanand_07.webp",
+   "pro": true,
+   "price": 100
+  },
+  {
+   "id": "rl_premanand_08",
+   "name": "Premanand Maharaj 8",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "premanand",
+   "file": "images/rl_premanand_08.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_premanand_09",
+   "name": "Premanand Maharaj 9",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "premanand",
+   "file": "images/rl_premanand_09.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_asaram_01",
+   "name": "Asaram Bapu 1",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "asaram",
+   "file": "images/rl_asaram_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_asaram_02",
+   "name": "Asaram Bapu 2",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "asaram",
+   "file": "images/rl_asaram_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_asaram_03",
+   "name": "Asaram Bapu 3",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "asaram",
+   "file": "images/rl_asaram_03.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_asaram_04",
+   "name": "Asaram Bapu 4",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "asaram",
+   "file": "images/rl_asaram_04.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_asaram_05",
+   "name": "Asaram Bapu 5",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "asaram",
+   "file": "images/rl_asaram_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_saibaba_01",
+   "name": "Sai Baba 1",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "saibaba",
+   "file": "images/rl_saibaba_01.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_saibaba_02",
+   "name": "Sai Baba 2",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "saibaba",
+   "file": "images/rl_saibaba_02.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_saibaba_03",
+   "name": "Sai Baba 3",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "saibaba",
+   "file": "images/rl_saibaba_03.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_saibaba_04",
+   "name": "Sai Baba 4",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "saibaba",
+   "file": "images/rl_saibaba_04.webp",
+   "pro": true,
+   "price": 150
+  },
+  {
+   "id": "rl_saibaba_05",
+   "name": "Sai Baba 5",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "saibaba",
+   "file": "images/rl_saibaba_05.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_saibaba_06",
+   "name": "Sai Baba 6",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "saibaba",
+   "file": "images/rl_saibaba_06.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_saibaba_07",
+   "name": "Sai Baba 7",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "saibaba",
+   "file": "images/rl_saibaba_07.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_saibaba_08",
+   "name": "Sai Baba 8",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "saibaba",
+   "file": "images/rl_saibaba_08.webp",
+   "pro": true,
+   "price": 200
+  },
+  {
+   "id": "rl_saibaba_09",
+   "name": "Sai Baba 9",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "saibaba",
+   "file": "images/rl_saibaba_09.webp",
+   "pro": false,
+   "price": 0
+  },
+  {
+   "id": "rl_saibaba_10",
+   "name": "Sai Baba 10",
+   "category": "Religious",
+   "sub": "Spiritual Gurus",
+   "tag": "saibaba",
+   "file": "images/rl_saibaba_10.webp",
+   "pro": true,
+   "price": 150
   }
  ]
 }
