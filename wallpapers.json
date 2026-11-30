@@ -2934,46 +2934,6 @@
    "price": 0
   },
   {
-   "id": "rl_krishna_07",
-   "name": "Lord Krishna 7",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "krishna",
-   "file": "images/rl_krishna_07.webp",
-   "pro": true,
-   "price": 100
-  },
-  {
-   "id": "rl_krishna_08",
-   "name": "Lord Krishna 8",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "krishna",
-   "file": "images/rl_krishna_08.webp",
-   "pro": true,
-   "price": 150
-  },
-  {
-   "id": "rl_krishna_09",
-   "name": "Lord Krishna 9",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "krishna",
-   "file": "images/rl_krishna_09.webp",
-   "pro": false,
-   "price": 0
-  },
-  {
-   "id": "rl_krishna_10",
-   "name": "Lord Krishna 10",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "krishna",
-   "file": "images/rl_krishna_10.webp",
-   "pro": true,
-   "price": 200
-  },
-  {
    "id": "rl_krishna_11",
    "name": "Lord Krishna 11",
    "category": "Religious",
@@ -3002,16 +2962,6 @@
    "file": "images/rl_krishna_13.webp",
    "pro": true,
    "price": 100
-  },
-  {
-   "id": "rl_krishna_14",
-   "name": "Lord Krishna 14",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "krishna",
-   "file": "images/rl_krishna_14.webp",
-   "pro": false,
-   "price": 0
   },
   {
    "id": "rl_krishna_15",
@@ -3404,16 +3354,6 @@
    "price": 0
   },
   {
-   "id": "rl_shiva_17",
-   "name": "Lord Shiva 17",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "shiva",
-   "file": "images/rl_shiva_17.webp",
-   "pro": false,
-   "price": 0
-  },
-  {
    "id": "rl_shiva_18",
    "name": "Lord Shiva 18",
    "category": "Religious",
@@ -3594,16 +3534,6 @@
    "price": 0
   },
   {
-   "id": "rl_ram_11",
-   "name": "Lord Ram 11",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "ram",
-   "file": "images/rl_ram_11.webp",
-   "pro": false,
-   "price": 0
-  },
-  {
    "id": "rl_ram_12",
    "name": "Lord Ram 12",
    "category": "Religious",
@@ -3612,16 +3542,6 @@
    "file": "images/rl_ram_12.webp",
    "pro": true,
    "price": 150
-  },
-  {
-   "id": "rl_ram_13",
-   "name": "Lord Ram 13",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "ram",
-   "file": "images/rl_ram_13.webp",
-   "pro": false,
-   "price": 0
   },
   {
    "id": "rl_ram_14",
@@ -3702,26 +3622,6 @@
    "file": "images/rl_ram_21.webp",
    "pro": true,
    "price": 100
-  },
-  {
-   "id": "rl_ram_22",
-   "name": "Lord Ram 22",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "ram",
-   "file": "images/rl_ram_22.webp",
-   "pro": true,
-   "price": 200
-  },
-  {
-   "id": "rl_ram_23",
-   "name": "Lord Ram 23",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "ram",
-   "file": "images/rl_ram_23.webp",
-   "pro": false,
-   "price": 0
   },
   {
    "id": "rl_ram_24",
@@ -3824,16 +3724,6 @@
    "price": 0
   },
   {
-   "id": "rl_ram_34",
-   "name": "Lord Ram 34",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "ram",
-   "file": "images/rl_ram_34.webp",
-   "pro": false,
-   "price": 0
-  },
-  {
    "id": "rl_ram_35",
    "name": "Lord Ram 35",
    "category": "Religious",
@@ -3890,16 +3780,6 @@
    "sub": "Hinduism",
    "tag": "ganesha",
    "file": "images/rl_ganesha_04.webp",
-   "pro": false,
-   "price": 0
-  },
-  {
-   "id": "rl_ganesha_05",
-   "name": "Lord Ganesha 5",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "ganesha",
-   "file": "images/rl_ganesha_05.webp",
    "pro": false,
    "price": 0
   },
@@ -4074,16 +3954,6 @@
    "price": 200
   },
   {
-   "id": "rl_ganesha_23",
-   "name": "Lord Ganesha 23",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "ganesha",
-   "file": "images/rl_ganesha_23.webp",
-   "pro": false,
-   "price": 0
-  },
-  {
    "id": "rl_ganesha_24",
    "name": "Lord Ganesha 24",
    "category": "Religious",
@@ -4092,16 +3962,6 @@
    "file": "images/rl_ganesha_24.webp",
    "pro": false,
    "price": 0
-  },
-  {
-   "id": "rl_ganesha_25",
-   "name": "Lord Ganesha 25",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "ganesha",
-   "file": "images/rl_ganesha_25.webp",
-   "pro": true,
-   "price": 150
   },
   {
    "id": "rl_ganesha_26",
@@ -4592,16 +4452,6 @@
    "file": "images/rl_swaminarayan_14.webp",
    "pro": true,
    "price": 150
-  },
-  {
-   "id": "rl_swaminarayan_15",
-   "name": "Swaminarayan 15",
-   "category": "Religious",
-   "sub": "Hinduism",
-   "tag": "swaminarayan",
-   "file": "images/rl_swaminarayan_15.webp",
-   "pro": false,
-   "price": 0
   },
   {
    "id": "rl_swaminarayan_16",
@@ -5170,16 +5020,6 @@
    "sub": "Buddhism",
    "tag": "buddha",
    "file": "images/rl_buddha_10.webp",
-   "pro": false,
-   "price": 0
-  },
-  {
-   "id": "rl_buddha_11",
-   "name": "Buddha 11",
-   "category": "Religious",
-   "sub": "Buddhism",
-   "tag": "buddha",
-   "file": "images/rl_buddha_11.webp",
    "pro": false,
    "price": 0
   },
